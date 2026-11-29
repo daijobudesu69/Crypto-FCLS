@@ -1,5 +1,13 @@
 # Changelog
 
+## local-1.0 — 2026-11-29 (mode darurat: repo GitHub lama diblokir)
+
+- Repo `daijobudesu69/Crypto-FCL` diblokir GitHub (ToS) sejak 2026-11-24. Bot dilanjutkan di repo private baru `daijobudesu69/Crypto-FCL-Paper`.
+- `run_local.py`: runner catch-up memakai kode bot yang sama (fclbot/ tidak diubah). Grid 10 menit (stop), funding + mark tiap jam, rebalance 08:20 UTC; sinyal funding Binance dari arsip premium index harian (fclbot.bootstrap). Menulis `FCL_LOGBOOK.md`.
+- State dilanjutkan dari checkpoint 2026-11-22 00:05 UTC; 22-29 Nov diisi ulang oleh runner.
+- GitHub Actions dimatikan: workflow dipindah ke `docs/disabled-github-workflows/*.yml.txt` (watcher 24/7 + commit tiap 10 menit diduga penyebab blokir). Jadwal sekarang dari routine cloud Claude, 1 run + 1 commit per hari.
+- Telegram / Google Sheets tidak aktif di mode ini.
+
 ## 2026-10-25 — infra v1.0.2 (aturan strategi tidak berubah)
 - Feed BinPerp putus ≥ 14 hari: semua posisi paper ditutup, `control/bot.yaml` → `mode: off` (di-commit `save_state.sh`), alarm. Setelah dinyalakan lagi, hitungan putus mulai dari nol dan 15 hari terakhir diisi dari arsip.
 - 2 tes baru (17 total).
