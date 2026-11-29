@@ -51,6 +51,10 @@ def load_meta() -> dict:
 def main() -> None:
     cfg = config.load()
     p = cfg.strategy
+    import yaml
+    mode = (yaml.safe_load(open(os.path.join(ROOT, "control", "bot.yaml"), encoding="utf-8")) or {}).get("mode", "off")
+    if mode != "paper":
+        print(f"control/bot.yaml mode={mode!r}: runner tidak memproses apa pun"); write_logbook(cfg); return
     meta = load_meta()
     last_t = dt.datetime.fromisoformat(meta["last_t"])
     now = floor10(dt.datetime.now(UTC) - dt.timedelta(minutes=5))   # last fully closed 5m bar
