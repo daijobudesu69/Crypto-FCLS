@@ -1,6 +1,6 @@
 # FCL — logbook paper trading (runner lokal)
 
-Update terakhir: **2026-12-02T08:40 UTC**. Mulai paper 2026-10-24 18:11 UTC, modal 200 USD.
+Update terakhir: **2026-12-03T08:40 UTC**. Mulai paper 2026-10-24 18:11 UTC, modal 200 USD.
 
 > Repo GitHub `daijobudesu69/Crypto-FCL` diblokir sejak 2026-11-24. Mulai 2026-11-22 00:05 UTC (checkpoint clone lokal) bot dijalankan **lokal** dengan kode asli via `run_local.py`. Sinyal funding Binance diisi dari arsip premium index harian (bukan rekaman predictedFundings), harga dari candle 5m HYPE. Rekaman asli bot GitHub 22–24 Nov tidak bisa diakses, jadi angka sejak 22 Nov bisa sedikit berbeda dari yang akan dicatat bot GitHub.
 
@@ -8,15 +8,15 @@ Update terakhir: **2026-12-02T08:40 UTC**. Mulai paper 2026-10-24 18:11 UTC, mod
 
 | metrik | nilai |
 |---|---|
-| Ekuitas | 202.67 USD |
-| Return sejak start | +1.33% |
-| Return sejak 22 Nov (runner lokal) | +2.18% |
-| Puncak / drawdown | 211.38 / -4.12% |
-| PnL harga (kumulatif) | +2.10 |
-| Funding (kumulatif) | +1.86 |
-| Fee (kumulatif) | -1.29 |
+| Ekuitas | 202.14 USD |
+| Return sejak start | +1.07% |
+| Return sejak 22 Nov (runner lokal) | +1.91% |
+| Puncak / drawdown | 211.38 / -4.37% |
+| PnL harga (kumulatif) | +1.47 |
+| Funding (kumulatif) | +2.00 |
+| Fee (kumulatif) | -1.34 |
 | Long / short | 8 / 8 |
-| Gross / net exposure | 0.94 / -0.00 |
+| Gross / net exposure | 0.87 / +0.02 |
 
 ## Ekuitas harian (00:00 UTC) dan rebalance
 
@@ -43,27 +43,29 @@ Update terakhir: **2026-12-02T08:40 UTC**. Mulai paper 2026-10-24 18:11 UTC, mod
 | 2026-12-01T08:20 | rebalance | 203.30 | -3.82 | 8 | 8 | 2.80 | 1.77 | 1.27 |
 | 2026-12-02T00:00 | mark | 202.77 | -4.07 | 8 | 8 | 2.24 | 1.81 | 1.27 |
 | 2026-12-02T08:20 | rebalance | 202.67 | -4.12 | 8 | 8 | 2.10 | 1.86 | 1.29 |
+| 2026-12-03T00:00 | mark | 198.71 | -5.99 | 8 | 7 | -1.94 | 1.95 | 1.30 |
+| 2026-12-03T08:20 | rebalance | 202.14 | -4.37 | 8 | 8 | 1.47 | 2.00 | 1.34 |
 
 ## Posisi terbuka
 
 | coin | side | qty | entry_px | last_px | notional | uPnL | opened_utc |
 |---|---|---|---|---|---|---|---|
-| AERO | short | -31.104836 | 0.41057 | 0.39828 | 12.39 | 0.38 | 2026-11-27T08:20 |
-| BNB | short | -0.022846 | 554.21 | 570.49 | 13.03 | -0.37 | 2026-11-26T08:20 |
-| BTC | short | -0.000215 | 59521.0 | 60369.0 | 12.96 | -0.18 | 2026-11-30T08:20 |
-| FARTCOIN | short | -100.096092 | 0.12488 | 0.0852 | 8.53 | 3.97 | 2026-10-24T18:11 |
-| GRASS | short | -25.362851 | 0.54837 | 0.37476 | 9.50 | 4.40 | 2026-11-03T08:20 |
-| PONS | short | -107.408537 | 0.11794 | 0.11794 | 12.67 | -0.00 | 2026-12-02T08:20 |
-| USELESS | short | -180.447318 | 0.0731 | 0.093504 | 16.87 | -3.68 | 2026-11-28T08:20 |
-| XMR | short | -0.024311 | 520.82 | 390.76 | 9.50 | 3.16 | 2026-11-26T08:20 |
-| CHIP | long | 420.290393 | 0.030237 | 0.030115 | 12.66 | -0.05 | 2026-12-01T08:20 |
-| DOT | long | 20.016717 | 0.6385 | 0.66924 | 13.40 | 0.62 | 2026-11-30T08:20 |
-| FET | long | 107.154338 | 0.1231 | 0.12225 | 13.10 | -0.09 | 2026-11-28T08:20 |
-| JUP | long | 56.093013 | 0.254525 | 0.24419 | 13.70 | -0.58 | 2026-11-12T08:20 |
-| TRUMP | long | 10.940789 | 1.2666 | 0.81708 | 8.94 | -4.92 | 2026-11-05T08:20 |
-| WLD | long | 38.177948 | 0.3643 | 0.24459 | 9.34 | -4.57 | 2026-11-03T08:20 |
-| WLFI | long | 666.331530 | 0.019796 | 0.014173 | 9.44 | -3.75 | 2026-11-28T08:20 |
-| kPEPE | long | 4198.366475 | 0.003402 | 0.003467 | 14.56 | 0.27 | 2026-11-23T08:20 |
+| AERO | short | -31.104836 | 0.41057 | 0.35276 | 10.97 | 1.80 | 2026-11-27T08:20 |
+| BNB | short | -0.022846 | 554.21 | 537.83 | 12.29 | 0.37 | 2026-11-26T08:20 |
+| BTC | short | -0.000215 | 59521.0 | 56416.0 | 12.11 | 0.67 | 2026-11-30T08:20 |
+| ETH | short | -0.007973 | 1584.8 | 1584.8 | 12.64 | -0.00 | 2026-12-03T08:20 |
+| FARTCOIN | short | -100.096092 | 0.12488 | 0.08203 | 8.21 | 4.29 | 2026-10-24T18:11 |
+| GRASS | short | -25.362851 | 0.54837 | 0.32265 | 8.18 | 5.72 | 2026-11-03T08:20 |
+| XMR | short | -0.024311 | 520.82 | 358.22 | 8.71 | 3.95 | 2026-11-26T08:20 |
+| ZEC | short | -0.017368 | 727.56 | 727.56 | 12.64 | -0.00 | 2026-12-03T08:20 |
+| APT | long | 34.169910 | 0.3698 | 0.3698 | 12.64 | 0.00 | 2026-12-03T08:20 |
+| DOT | long | 20.016717 | 0.6385 | 0.64327 | 12.88 | 0.10 | 2026-11-30T08:20 |
+| FET | long | 107.154338 | 0.1231 | 0.11689 | 12.53 | -0.67 | 2026-11-28T08:20 |
+| JUP | long | 56.093013 | 0.254525 | 0.22001 | 12.34 | -1.94 | 2026-11-12T08:20 |
+| TRUMP | long | 10.940789 | 1.2666 | 0.79019 | 8.65 | -5.21 | 2026-11-05T08:20 |
+| WLD | long | 38.177948 | 0.3643 | 0.23229 | 8.87 | -5.04 | 2026-11-03T08:20 |
+| WLFI | long | 666.331530 | 0.019796 | 0.012372 | 8.24 | -4.95 | 2026-11-28T08:20 |
+| kPEPE | long | 4198.366475 | 0.003402 | 0.003273 | 13.74 | -0.54 | 2026-11-23T08:20 |
 
 ## Rebalance harian (08:20 UTC = 15:20 WIB)
 
@@ -80,6 +82,7 @@ Update terakhir: **2026-12-02T08:40 UTC**. Mulai paper 2026-10-24 18:11 UTC, mod
 | 2026-11-30 | 8 | 50 | kPEPE, WLD, TRUMP, JUP, DOT, WLFI, BCH, FET | BTC, XMR, BNB, FARTCOIN, PONS, AERO, USELESS, GRASS | BCH, BTC, DOT | APT, TIA, ZEC | 0.58 |
 | 2026-12-01 | 8 | 50 | kPEPE, WLD, TRUMP, JUP, WLFI, DOT, FET, CHIP | BTC, ZEC, XMR, BNB, FARTCOIN, AERO, USELESS, GRASS | CHIP, ZEC | BCH, PONS | 0.655 |
 | 2026-12-02 | 8 | 50 | kPEPE, WLD, TRUMP, JUP, WLFI, DOT, FET, CHIP | BTC, XMR, BNB, FARTCOIN, AERO, PONS, USELESS, GRASS | PONS | ZEC | 0.726 |
+| 2026-12-03 | 8 | 50 | kPEPE, WLD, TRUMP, JUP, WLFI, DOT, FET, APT | BTC, ETH, ZEC, XMR, BNB, FARTCOIN, AERO, GRASS | APT, ETH, ZEC | CHIP, PONS | 0.802 |
 
 ## Logbook order (sejak 2026-11-22)
 
@@ -125,6 +128,12 @@ Update terakhir: **2026-12-02T08:40 UTC**. Mulai paper 2026-10-24 18:11 UTC, mod
 | 2026-12-01T08:20:00+00:00 | 2026-12-01 | ZEC | sell | open | -0.01509373 | 841.96 | 12.70832061 | 0.00826041 | masuk buku |
 | 2026-12-02T08:20:00+00:00 | 2026-12-02 | ZEC | buy | close | 0.01509373 | 809.76 | 12.22230236 | 0.00794450 | keluar dari buku |
 | 2026-12-02T08:20:00+00:00 | 2026-12-02 | PONS | sell | open | -107.40853707 | 0.11794 | 12.66776286 | 0.00823405 | masuk buku |
+| 2026-12-02T19:20:00+00:00 | 2026-12-02 | USELESS | buy | stop | 180.44731821 | 0.102912 | 18.57019441 | 0.01207063 | stop +40% |
+| 2026-12-03T08:20:00+00:00 | 2026-12-03 | CHIP | sell | close | -420.29039279 | 0.027238 | 11.44786972 | 0.00744112 | keluar dari buku |
+| 2026-12-03T08:20:00+00:00 | 2026-12-03 | PONS | buy | close | 107.40853707 | 0.10337 | 11.10282048 | 0.00721683 | keluar dari buku |
+| 2026-12-03T08:20:00+00:00 | 2026-12-03 | APT | buy | open | 34.16990987 | 0.3698 | 12.63603267 | 0.00821342 | masuk buku |
+| 2026-12-03T08:20:00+00:00 | 2026-12-03 | ETH | sell | open | -0.00797327 | 1584.8 | 12.63603267 | 0.00821342 | masuk buku |
+| 2026-12-03T08:20:00+00:00 | 2026-12-03 | ZEC | sell | open | -0.01736768 | 727.56 | 12.63603267 | 0.00821342 | masuk buku |
 
 ## Stop
 
@@ -140,6 +149,7 @@ Belum ada stop sejak 22 Nov.
 | 2026-11-30T08:51:40+00:00 | 2026-11-30T08:40:00+00:00 | 1 | 0 | 408 | 3 | 0 |
 | 2026-12-01T08:51:30+00:00 | 2026-12-01T08:40:00+00:00 | 1 | 0 | 408 | 3 | 0 |
 | 2026-12-02T08:52:12+00:00 | 2026-12-02T08:40:00+00:00 | 1 | 0 | 330 | 3 | 0 |
+| 2026-12-03T08:52:23+00:00 | 2026-12-03T08:40:00+00:00 | 1 | 1 | 414 | 3 | 0 |
 
 ## Cara pakai
 
