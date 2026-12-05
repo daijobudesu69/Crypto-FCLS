@@ -1,5 +1,10 @@
 # Changelog
 
+## local-1.2 — 2026-12-05 (kembali ke sistem GitHub Actions lama)
+
+- Keputusan pemilik: workflow lama dipulihkan persis (bot.yml watcher, watchdog.yml, control.yml, ci.yml, smoke.yml, bootstrap.yml) dari `docs/disabled-github-workflows/`, tanpa perubahan isi. `fcl-daily.yml` dihapus. Kode bot dan state tidak diubah.
+- Secret Telegram / Google Sheets belum diisi di repo ini.
+
 ## local-1.1 — 2026-12-05 (jadwal pindah ke GitHub Actions harian)
 
 - `.github/workflows/fcl-daily.yml`: 1 run per hari (08:45 UTC) memakai `run_local.py`, maksimal 1 commit. Tanpa watcher / dispatch ulang. fclbot/ tidak diubah.
