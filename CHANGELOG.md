@@ -1,5 +1,11 @@
 # Changelog
 
+## local-1.1 — 2026-12-05 (jadwal pindah ke GitHub Actions harian)
+
+- `.github/workflows/fcl-daily.yml`: 1 run per hari (08:45 UTC) memakai `run_local.py`, maksimal 1 commit. Tanpa watcher / dispatch ulang. fclbot/ tidak diubah.
+- Routine cloud Claude "FCL paper daily" dimatikan supaya state tidak ditulis dua kali.
+- Repo di-rename dari `Crypto-FCL-Paper` ke `Crypto-FCLS`.
+
 ## local-1.0 — 2026-11-29 (mode darurat: repo GitHub lama diblokir)
 
 - Repo `daijobudesu69/Crypto-FCL` diblokir GitHub (ToS) sejak 2026-11-24. Bot dilanjutkan di repo private baru `daijobudesu69/Crypto-FCL-Paper`.
