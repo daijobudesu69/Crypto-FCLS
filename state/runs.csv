@@ -745,3 +745,4 @@ time_utc,commit,mode,snapshot,daily,errors,duration_s
 2026-12-08T00:55:19+00:00,fb44c00395,paper,settled=0 pending=91,0,,0.4
 2026-12-08T01:55:38+00:00,fb44c00395,paper,settled=0 pending=91,0,,0.7
 2026-12-08T02:55:56+00:00,fb44c00395,paper,settled=0 pending=91,0,,0.6
+2026-12-08T04:05:03+00:00,b9b6f8e84e,paper,settled=45 pending=91,0,,3.7
