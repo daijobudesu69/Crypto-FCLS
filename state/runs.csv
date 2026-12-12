@@ -852,3 +852,4 @@ time_utc,commit,mode,snapshot,daily,errors,duration_s
 2026-12-12T11:22:34+00:00,9152040654,paper,settled=0 pending=91,0,,0.5
 2026-12-12T12:25:13+00:00,9152040654,paper,settled=0 pending=91,0,,0.5
 2026-12-12T13:25:32+00:00,9152040654,paper,settled=0 pending=91,0,,0.5
+2026-12-12T14:26:16+00:00,fee01c4497,paper,settled=0 pending=91,0,,0.4
